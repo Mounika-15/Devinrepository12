@@ -28,6 +28,16 @@ Interactive API documentation is auto-generated at `http://127.0.0.1:8000/docs`
 | PUT | `/employees/{id}` | Update an employee (404 if missing, 409 on duplicate email) |
 | DELETE | `/employees/{id}` | Delete an employee (204) |
 
+## Streamlit UI
+
+With the API running, start the frontend:
+
+```bash
+.venv/bin/streamlit run streamlit_app.py
+```
+
+Opens at `http://127.0.0.1:8501` with tabs to list, add, update, and delete employees.
+
 ## Tests
 
 ```bash
